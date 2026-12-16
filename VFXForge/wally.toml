@@ -1,0 +1,10 @@
+[package]
+name = "your-github-name/vfxforge"
+description = "Procedural impacts, ground cracks, shockwaves and camera shake for Roblox"
+version = "0.1.0"
+license = "MIT"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+include = ["src", "src/**", "default.project.json", "wally.toml", "README.md", "LICENSE"]
+
+[dependencies]
